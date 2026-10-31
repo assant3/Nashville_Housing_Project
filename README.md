@@ -21,7 +21,7 @@ This project is aimed at cleaning a messy real-estate sales dataset and explorin
 - MySQL, MySQL Workbench (Data Cleaning and EDA)
 - ILovePDF for the xlsx to CSV conversion
   
-**Files:** `Nashville_Housing.csv` `Nashville_Housing_Data_Cleaning_Project.sql`, `Nashville_Housing_EDA_Project.sql`
+**Files:** `Nashville_Housing.csv` `Nashville_Housing_Data_Cleaning_Project.sql`, `Nashville_Housing_Data_EDA_Project.sql`
 
 ## Data cleaning
 
